@@ -1,5 +1,7 @@
 # Log-01 | June 17 - Day 1
 
+![Chess scene from HP](https://64.media.tumblr.com/9a46d5739e6cc33859616e3f19ac1892/tumblr_muxw4mjb481qdv8mto2_500.gif)
+
 After months of hard work learning Ruby, I have finally reached the final section of the Ruby course where the assignment is to create a chess game that's playable in the terminal. It is a very exciting project for me as I am a fan of chess and I am eager to put everything I have built in my earlier projects into a user-friendly game system.
 
 Below is a short summary of features I am considering to include in this project:
