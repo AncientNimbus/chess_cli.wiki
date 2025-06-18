@@ -5,3 +5,4 @@ I will use this site to document my progress, share my thoughts and discovery as
 
 # DevLog Entries
 1. [Log-01 | Gearing Up](https://github.com/AncientNimbus/rb-chess/wiki/DevLog#log-01--gearing-up)
+2. [Log-02 | The Many Ways to Express a Chess Move](https://github.com/AncientNimbus/rb-chess/wiki/DevLog#log-02--the-many-ways-to-express-a-chess-move)
