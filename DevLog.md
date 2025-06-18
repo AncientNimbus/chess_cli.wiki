@@ -1,4 +1,4 @@
-# Log-01 | June 17 - Day 1
+# Log-01 | Gearing Up
 
 ![Chess scene from HP](https://64.media.tumblr.com/9a46d5739e6cc33859616e3f19ac1892/tumblr_muxw4mjb481qdv8mto2_500.gif)
 
