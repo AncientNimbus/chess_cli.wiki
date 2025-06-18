@@ -34,7 +34,7 @@ People have been playing chess long before computers were invented. To facilitat
 
 **Algebraic Notation**
 
-Algebraic notation is the official standard for expressing chess movements. It is easy to follow (not so easy for me at the moment), and it is globally accepted across competitions and teaching materials. I am surprised to learn that there is even [[training](https://lichess.org/training/coordinate)](https://lichess.org/training/coordinate) to help you memorise this system better. To express a move, you might write 'Nxc6' which represents 'Knight captures c6'. As you can see, it is quite machine-friendly too. This system also features a clever way of handling special moves such as castling '0-0' for 'Castling Kingside'.
+Algebraic notation is the official standard for expressing chess movements. It is easy to follow (not so easy for me at the moment), and it is globally accepted across competitions and teaching materials. I am surprised to learn that there is even [training](https://lichess.org/training/coordinate) to help you memorise this system better. To express a move, you might write 'Nxc6' which represents 'Knight captures c6'. As you can see, it is quite machine-friendly too. This system also features a clever way of handling special moves such as castling '0-0' for 'Castling Kingside'.
 
 **Numeric Notation**
 
@@ -50,6 +50,6 @@ We all know that the notation system is very concise and with practice it will l
 
 **Further reading**
 
-If you wish to learn more about chess notation, this [[page written by Edward Winter](https://www.chesshistory.com/winter/extra/notation.html)](https://www.chesshistory.com/winter/extra/notation.html) covers this topic in great detail.
+If you wish to learn more about chess notation, this [page written by Edward Winter](https://www.chesshistory.com/winter/extra/notation.html) covers this topic in great detail.
 
 ---
