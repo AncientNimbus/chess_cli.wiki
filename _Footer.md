@@ -1,0 +1,1 @@
+All rights reserved | No part of this wiki may be reproduced or used without explicit permission from the [author](https://github.com/AncientNimbus).
